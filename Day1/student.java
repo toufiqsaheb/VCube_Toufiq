@@ -6,6 +6,10 @@ public class student {
 	short s;
 	int a;
 	long M;
+	float f;
+	double d;
+	char c;
+	boolean boo;
 
 	public static void main(String[] args) {
 		student A = new student();
@@ -22,6 +26,18 @@ public class student {
 		System.out.println(a);
 		M=9392111785L;
 		System.out.println(M);
+		f=108526975.863f;
+		System.out.println(f);
+		d=108.0;
+		System.out.println(d);
+		c=50;
+		System.out.println(c);
+		boo=true;
+		if(boo=true) {
+			System.out.println("Good Job!!");
+		}
+		System.out.println(boo);
+		
 		
 
 	}
